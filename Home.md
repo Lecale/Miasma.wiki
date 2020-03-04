@@ -1,0 +1,1 @@
+Miasma is a pairing program for [McMahon](https://senseis.xmp.net/?McMahon) tournaments. It is the second version of [Ire](https://github.com/Lecale/Ire/wiki), which was mostly written in the dead of night.
