@@ -24,11 +24,15 @@ This pairs the tournament according to SOS and MMS. At the end of the tournament
 So here we used MMS and SOS to build pairings, but in the final ordering we only used MMS, then MOS, then MDOS. Funky eh? Well maybe it is not really especially funky, in fact it isn't even slightly funky, but don't let that stop you from knowing that this exists and can be used in the program. To sum up, by default a tiebreaker applies to both pairings and end ordering. You can type the keywords PAIR and END to make further distinctions.
 
 ### Definitions
-* **MDOS**: A tiebreaker. I might have invented this one. It is the mean value of your SODOS. It might be less confusing if this was named ADOS.
-* **MSOS**: A tiebreaker. I call it Median SOS, but perhaps more accurate is is the _Most_ Of your SOS. The score from the highest and lowest opponent are dropped. In the case of byes, an average from actual opponents will be used. In chess it is called _Median_ or _Median-Buchholz_. Note that in rounds 1 and 2 we set MSOS to equal SOS. MSOS is designed to be used with longer tournaments - let's say 5 rounds at a minimum. 
-</div>
-* **SODOS**: A tiebreaker. This is the sum of your defeated opponents' MMS. In the case of byes, an average from actual opponents will be used. In chess it is called _Sonneborn-Berger_. NOTE in our implementation we break ties first by looking at the number of wins to solve the McMahon origin problem.
-* **SOS**: A tiebreaker. This is the sum of your opponents' MMS. In the case of byes, an average from actual opponents will be used. In chess it is called _Solkoff_.
-* **SOSOS**: A tiebreaker. This is the sum of your opponents' SOS. In the case of byes, an average from actual opponents will be used. Suprisingly I have not found a name for this in the Chess world!
-* **SOR**: A tiebreaker. This is the sum of your opponent's ratings. In the case of byes, an average from actual opponents will be used. How do we handle handicaps? Well we add the grade width to the opponent's rating in that case.
-* **SODOR**: A tiebreaker. This is the sum of your defeated opponent's ratings. In the case of byes, an average from actual opponents will be used.
+
+* **MDOS**: A tiebreaker. I might have invented this one. It is the mean value of your SODOS. It might be less confusing if this was named ADOS.   
+* **MSOS**: A tiebreaker. I call it Median SOS, but perhaps more accurate is is the _Most_ Of your SOS. The score from the highest and lowest opponent are dropped. In the case of byes, an average from actual opponents will be used. In chess it is called _Median_ or _Median-Buchholz_. Note that in rounds 1 and 2 we set MSOS to equal SOS. MSOS is designed to be used with longer tournaments - let's say 5 rounds at a minimum.    
+* **SODOS**: A tiebreaker. This is the sum of your defeated opponents' MMS. In the case of byes, an average from actual opponents will be used. In chess it is called _Sonneborn-Berger_. NOTE in our implementation we break ties first by looking at the number of wins to solve the McMahon origin problem.   
+* **SOS**: A tiebreaker. This is the sum of your opponents' MMS. In the case of byes, an average from actual opponents will be used. In chess it is called _Solkoff_.   
+* **SOSOS**: A tiebreaker. This is the sum of your opponents' SOS. In the case of byes, an average from actual opponents will be used. Suprisingly I have not found a name for this in the Chess world!   
+* **SOR**: A tiebreaker. This is the sum of your opponent's ratings. In the case of byes, an average from actual opponents will be used. How do we handle handicaps? Well we add the grade width to the opponent's rating in that case.   
+* **SODOR**: A tiebreaker. This is the sum of your defeated opponent's ratings. In the case of byes, an average from actual opponents will be used.   
+
+### Visualisation of the key Tiebreakers and their Calculation
+![A results table](https://github.com/Lecale/Miasma/blob/master/Documentation/table1.JPG)
+![A table of tiebreakers](https://github.com/Lecale/Miasma/blob/master/Documentation/table2.JPG)
