@@ -1,0 +1,1 @@
+When it comes to entering in data, Miasma is not a some soft, accommodating, understanding beast. Errors will produce errors. So you have to learn how to use it, but thankfully that won't be very hard.
