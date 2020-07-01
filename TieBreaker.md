@@ -7,7 +7,7 @@ Now that we've taken the time to explain all of that, let me tell you a secret. 
     
 What do we do if somebody took a bye? Well first off, every player taking a bye gets a half point added to their MMS. Then we say that their imaginary opponent is the average of all their other opponents. Once we've constructed the imaginary opponent, then we make the tiebreak calculations.
 
-How do handicaps enter into the equation? Well, assuming that you allowed them, they are subtracted or added to the MMS of the opponent when considering the values of SOS, MSOS, MDOS, or SODOS. For SOR or SODOR, we are adding grading widths instead.    
+How do handicaps enter into the equation? Well, assuming that you have allowed them, they are subtracted or added to the MMS of the opponent when considering the values of SOS, MSOS, MDOS, or SODOS. For SOR or SODOR, we are adding grading widths instead.    
 
 Remember that Tiebreakers are used to refine the Draw according to the [PairingTheory](https://github.com/Lecale/Miasma/wiki/PairingTheory). So unless you are using Simple pairing, then the order that you choose is important because you are defining the draw according to those tiebreakers. Having said that, we can also define an additional tiebreaker to apply only after the tournament has finished. This is done by adding the word END after the tiebreaker. As an example:
 
@@ -29,7 +29,7 @@ So here we used MMS and SOS to build pairings, but in the final ordering we only
 * **MSOS**: A tiebreaker. I call it Median SOS, but perhaps more accurate is is the _Most_ Of your SOS. The score from the highest and lowest opponent are dropped. In the case of byes, an average from actual opponents will be used. In chess it is called _Median_ or _Median-Buchholz_. Note that in rounds 1 and 2 we set MSOS to equal SOS. MSOS is designed to be used with longer tournaments - let's say 5 rounds at a minimum.    
 * **SODOS**: A tiebreaker. This is the sum of your defeated opponents' MMS. In the case of byes, an average from actual opponents will be used. In chess it is called _Sonneborn-Berger_. NOTE in our implementation we break ties first by looking at the number of wins to solve the McMahon origin problem.   
 * **SOS**: A tiebreaker. This is the sum of your opponents' MMS. In the case of byes, an average from actual opponents will be used. In chess it is called _Solkoff_.   
-* **SOSOS**: A tiebreaker. This is the sum of your opponents' SOS. In the case of byes, an average from actual opponents will be used. Suprisingly I have not found a name for this in the Chess world!   
+* **SOSOS**: A tiebreaker. This is the sum of your opponents' SOS. In the case of byes, an average from actual opponents will be used. Surprisingly I have not found a name for this in the Chess world!   
 * **SOR**: A tiebreaker. This is the sum of your opponent's ratings. In the case of byes, an average from actual opponents will be used. How do we handle handicaps? Well we add the grade width to the opponent's rating in that case.   
 * **SODOR**: A tiebreaker. This is the sum of your defeated opponent's ratings. In the case of byes, an average from actual opponents will be used.   
 
